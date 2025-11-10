@@ -155,7 +155,7 @@ Analyzes a pipeline and validates if it's a DAG
 
 ## Dynamic handle Creation
 
-```json
+```
 Example:
 
 Text: "Welcome {{ user }}, your total is {{ total }}"
