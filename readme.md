@@ -2,12 +2,6 @@
 
 A visual node-based pipeline builder application with drag-and-drop functionality. Built with React and React Flow on the frontend, with a FastAPI backend for pipeline analysis.
 
-![Unsupported image]
-
-![Unsupported image]
-
-![Unsupported image]
-
 ## Features
 
 - 🎨 Drag-and-drop node-based interface
